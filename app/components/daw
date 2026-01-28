@@ -1,0 +1,90 @@
+<div className=" h-screen flex-col cent-poz w-screen ">
+
+
+            <div
+                className={`
+                fixed top-0 right-0 h-full w-40 bg-gray-900 text-white z-40
+                transform transition-transform duration-300 ease-in-out
+                ${open ? 'translate-x-0' : 'translate-x-full'}
+                `}
+            >
+            </div>
+
+            <div
+                className={`
+               fixed top-0 left-0 w-full h-60 bg-red-400 text-white z-20
+               transform transition-transform duration-300 ease-in-out
+               ${open1 ? 'translate-y-0' : '-translate-y-full'}
+               `}
+            >
+                <div className="flex flex-col h-full">
+                    <div className="h-120 w-full"></div>
+
+                    <div className="h-full w-full center-poz">
+                        CONTENT
+                    </div>
+
+
+                    <div
+                        className="h-5 w-full bg-gray-700 flex items-center justify-center cursor-pointer"
+                        onClick={() => setOpen1(false)}
+                    >
+                        Close
+                    </div>
+                </div>
+            </div>
+
+
+
+
+
+
+
+
+
+            <div className=" bg-neutral-600 w-full h-20  z-60 ">
+                <div className="cent-poz w-full h-full flex-row ">
+                    <div className="h-full w-50 bg-amber-800 center-poz hidden-mobile">Logo</div>
+                    <div className="h-full w-full cent-poz flex-row ">
+                        <div className="h-full w-full cent-poz ">Search or something</div>
+                        <div className="h-full w-50 bg-amber-800 flex justify-center items-center hidden-mobile">User</div>
+                        <div className="h-full w-20 bg-amber-800 flex justify-center items-center visible-mobile cursor-pointer" onClick={() => setOpen(!open)}>BAR</div>
+                    </div>
+                </div>
+            </div>
+            <div className=" bg-neutral-800 center-poz w-full h-full flex-row hidden-mobile">
+                <div className="h-full w-50 bg-red-400 flex justify-center items-center flex-col">
+
+                    <div className="h-full w-full cent-poz flex-col gap-2">
+                        <div className="w-full h-20 cent-poz">Bar-1</div>
+                        <div className="w-full h-20 cent-poz">Bar-2</div>
+                        <div className="w-full h-20 cent-poz">Bar-3</div>
+                        <div className="w-full h-20 cent-poz">Bar-4</div>
+                        <div className="w-full h-20 cent-poz">Bar-5</div>
+                    </div>
+                    <div className="h-full w-full"></div>
+                </div>
+
+                <Desk></Desk>
+
+
+            </div>
+            <div className=" bg-neutral-800 center-poz w-full h-full flex-col visible-mobile ">
+                <div className="h-20 w-full bg-red-400 center-poz flex-col z-30">
+                    <div className="h-full w-full cent-poz flex-row gap-2">
+                        <div className="w-20 h-full cent-poz ">Bar-1</div>
+                        <div className="w-20 h-full cent-poz">Bar-2</div>
+                        <div className="w-20 h-full cent-poz">Bar-3</div>
+                        <div className="w-20 h-full cent-poz">Bar-4</div>
+                    </div>
+                </div>
+                <div className="h-5 w-full bg-gray-700 center-poz cursor-pointer" onClick={() => setOpen1(!open1)}>More</div>
+                <div className="h-full w-full bg-blue-400 ">
+                    <div>
+                       <h1>Fow Login Data:</h1>
+                       <pre>{JSON.stringify(data, null, 2)}</pre>
+                    </div>
+                </div>
+            </div>
+
+        </div>
